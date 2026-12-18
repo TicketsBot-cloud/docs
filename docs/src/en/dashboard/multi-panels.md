@@ -67,7 +67,7 @@ When using dropdown mode, every panel must have a label. If a panel has neither 
 
 ### Description
 
-Only available when dropdown mode is enabled. An optional short description shown beneath the panel's label in the dropdown menu.
+Only available when dropdown mode is enabled or the panel is placed in a [Components v2](./settings/components-v2-builder#placing-panels-in-a-multi-panel) overflow menu. An optional short description shown beneath the panel's label in the dropdown or overflow menu.
 
 ## Panel Settings
 

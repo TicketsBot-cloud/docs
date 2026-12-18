@@ -28,15 +28,17 @@ A bordered box that groups other blocks together. Give it an accent colour, or m
 
 ### Section
 
-One to three text blocks shown beside a small image (thumbnail) or a button. Choose which with **Image**, **Link button** or, in a panel or multi-panel message, **Panel button**.
+One to three text blocks shown beside a small image (thumbnail), a button or an overflow menu. Choose which with **Image**, **Link button**, **Overflow menu** or, in a panel or multi-panel message, **Panel button**.
 
 ### Button Row
 
 A row of up to 5 buttons. Each button is either a **Link** button, which opens a URL, or, in a panel or multi-panel message, a **Ticket panel** button, which opens a ticket.
 
+An overflow menu can take the place of a button. When clicked, it opens a menu of items, which can be split into groups with optional labels. Items are set up like buttons, as **Link** or **Ticket panel** items. A link item can also have a description, and a ticket panel item in a multi-panel uses its panel's description from [Panel Customization](/dashboard/multi-panels#description).
+
 ### Text Display
 
-A block of markdown-formatted text, like the classic embed's description. [Placeholders](/miscellaneous/placeholders) can be used here, in a Section's text and in link button labels, but only in the welcome message. In link button labels, only placeholders marked **All** work, as in an embed title.
+A block of markdown-formatted text, like the classic embed's description. [Placeholders](/miscellaneous/placeholders) can be used here, in a Section's text, in link button labels and in link item labels and descriptions, but only in the welcome message. In link buttons and link items, only placeholders marked **All** work, as in an embed title.
 
 ### Media Gallery
 
@@ -58,7 +60,8 @@ In a Components v2 multi-panel, you decide where each selected panel appears:
 
 - A **Button Row** can hold ticket panel buttons as well as link buttons. Choose **Ticket panel** on a button, then pick the panel.
 - A **Section** can have a ticket panel's button beside its text. Choose **Panel button**, then pick the panel.
-- A **Panel Select** block places the panel dropdown. It lists every panel you have not placed as a button, and uses the multi-panel's placeholder text. It is only available when **Use Dropdown Menu** is enabled in the multi-panel's [Ticket Settings](/dashboard/multi-panels#use-dropdown-menu), and only one can be placed.
+- An overflow menu can hold ticket panel items as well as link items. Choose **Ticket panel** on an item, then pick the panel.
+- A **Panel Select** block places the panel dropdown. It lists every panel you have not placed as a button or menu item, and uses the multi-panel's placeholder text. It is only available when **Use Dropdown Menu** is enabled in the multi-panel's [Ticket Settings](/dashboard/multi-panels#use-dropdown-menu), and only one can be placed.
 
 Panels you do not place are added at the end of the message as buttons or a dropdown, depending on whether **Use Dropdown Menu** is enabled. If the message has a Panel Select block, they are listed in it instead and nothing is added at the end.
 
@@ -74,9 +77,10 @@ They cannot be edited or removed, are marked as added automatically in the live 
 
 ## Limits
 
-- A message can hold 40 components in total. This includes the components the bot adds itself: the open ticket button on a panel message; the Close, Close with Reason and Claim buttons on a welcome message, along with space for five form answers and their container, which is kept even if the panel has no form; or the panel buttons or dropdown on a multi-panel.
-- Text across the whole message, including Section text, is limited to 4,000 characters in total. Link button labels do not count towards this limit.
+- A message can hold 40 components in total. This includes the components the bot adds itself: the open ticket button on a panel message; the Close, Close with Reason and Claim buttons on a welcome message, along with space for five form answers and their container, which is kept even if the panel has no form; or the panel buttons or dropdown on a multi-panel. An overflow menu counts as one component, plus one for each of its items.
+- Text across the whole message, including Section text, is limited to 4,000 characters in total. Link button labels and overflow menus do not count towards this limit.
 - A Media Gallery holds 1 to 10 images.
+- An overflow menu holds 1 to 8 items across all its groups. Group and item labels can be at most 80 characters, and item descriptions at most 100.
 - Image and link URLs must be full `http://` or `https://` addresses with a domain name, without spaces or a username and password, and at most 512 characters.
 
 ## Welcome Message Details
