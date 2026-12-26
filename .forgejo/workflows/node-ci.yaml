@@ -1,0 +1,16 @@
+# Managed by tickets/repo-init. Change this repository's pipeline entry in
+# its config.yaml instead of editing this file, or the next run will propose
+# putting it back.
+name: Node CI
+
+on:
+  pull_request:
+
+jobs:
+  node:
+    uses: tickets/workflows/.forgejo/workflows/node-ci.yaml@main
+    with:
+      working_directory: "."
+      node_version: "22"
+      typecheck: false
+      build: true
